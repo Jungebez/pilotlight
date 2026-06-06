@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#1a1410"/>
+  <defs>
+    <radialGradient id="flameGrad" cx="50%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#fff4dc"/>
+      <stop offset="30%" stop-color="#f5a623"/>
+      <stop offset="70%" stop-color="#e8622c"/>
+      <stop offset="100%" stop-color="#7a2410" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGrad" cx="50%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#e8f4ff"/>
+      <stop offset="60%" stop-color="#7ab8f5"/>
+      <stop offset="100%" stop-color="#4488cc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- burner port -->
+  <rect x="196" y="370" width="120" height="44" rx="22" fill="#3a2f24"/>
+  <rect x="216" y="348" width="80" height="28" rx="14" fill="#2a1f14"/>
+  <!-- outer flame -->
+  <path d="M256 80 C196 160, 120 220, 124 310 C124 368, 184 410, 256 410 C328 410, 388 368, 388 310 C392 220, 316 160, 256 80Z" fill="url(#flameGrad)"/>
+  <!-- inner blue core -->
+  <path d="M256 270 C232 306, 224 340, 238 372 C244 388, 268 388, 274 372 C288 340, 280 306, 256 270Z" fill="url(#coreGrad)" opacity="0.9"/>
+</svg>

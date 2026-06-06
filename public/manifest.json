@@ -1,0 +1,17 @@
+{
+  "name": "PilotLight",
+  "short_name": "PilotLight",
+  "description": "Real-time AI situational coaching.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1410",
+  "theme_color": "#1a1410",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
