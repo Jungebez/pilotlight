@@ -12,6 +12,8 @@ export const viewport = {
   userScalable: false,
 };
 
+import { Analytics } from "@vercel/analytics/next";
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
@@ -22,7 +24,10 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body style={{ margin: 0, background: "#1a1410" }}>{children}</body>
+      <body style={{ margin: 0, background: "#1a1410" }}>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
